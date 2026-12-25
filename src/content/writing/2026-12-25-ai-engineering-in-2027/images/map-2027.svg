@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 378" width="740" height="378" role="img" aria-labelledby="mt md">
+  <title id="mt">What 2027 looks like, as one loop</title>
+  <desc id="md">Four parts, numbered like the predictions. 1: you hand off work from anywhere, away from your machine. 2: agents do the work, on code and on infrastructure such as incidents, deployments and costs. 4: every agent works inside a managed frame with an identity, permissions, skills, tools, an owner and an activity record. 3: their work goes through independent checks, not by the agent that did it, and comes back to you to approve by risk and outcome, not line by line.</desc>
+  <defs><marker id="m27-arrow" markerWidth="9" markerHeight="9" refX="8" refY="3.2" orient="auto"><path d="M0,0 L8,3.2 L0,6.4 Z" fill="var(--ink-soft, #586470)"/></marker></defs>
+  <g font-family="ui-sans-serif, system-ui, sans-serif">
+  <rect x="1" y="1" width="738" height="376" rx="8" fill="none" stroke="var(--ink-soft, #586470)" stroke-width="1.5"/>
+  <text x="20.0" y="42.0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="1"><tspan fill="var(--accent, #2f5c8f)" font-weight="700">1</tspan><tspan dx="8" fill="var(--ink-soft, #586470)">·&#160;FROM ANYWHERE</tspan></text>
+  <rect x="20.0" y="54.0" width="140.0" height="298.0" rx="4" fill="none" stroke="currentColor" stroke-width="2"/>
+  <text x="90.0" y="197.0" fill="currentColor" font-size="15" text-anchor="middle" font-weight="600">You</text>
+  <text x="90.0" y="219.0" fill="var(--ink-soft, #586470)" font-size="12" text-anchor="middle">away from</text>
+  <text x="90.0" y="235.0" fill="var(--ink-soft, #586470)" font-size="12" text-anchor="middle">your machine</text>
+  <path d="M160 122 L258 122" fill="none" stroke="var(--ink-soft, #586470)" stroke-width="1.5" marker-end="url(#m27-arrow)"/>
+  <text x="210.0" y="112.0" fill="var(--ink-soft, #586470)" font-size="12" text-anchor="middle">hand off work</text>
+  <rect x="260.0" y="54.0" width="460.0" height="192.0" rx="4" fill="none" stroke="var(--ink-soft, #586470)" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="276.0" y="78.0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="1"><tspan fill="var(--accent, #2f5c8f)" font-weight="700">2</tspan><tspan dx="8" fill="var(--ink-soft, #586470)">·&#160;AGENTS DO THE WORK</tspan></text>
+  <rect x="276.0" y="90.0" width="208.0" height="66.0" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/>
+  <text x="380.0" y="118.0" fill="currentColor" font-size="14" text-anchor="middle" font-weight="600">code</text>
+  <text x="380.0" y="138.0" fill="var(--ink-soft, #586470)" font-size="12" text-anchor="middle">writing and changing it</text>
+  <rect x="496.0" y="90.0" width="208.0" height="66.0" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/>
+  <text x="600.0" y="118.0" fill="currentColor" font-size="14" text-anchor="middle" font-weight="600">infrastructure</text>
+  <text x="600.0" y="138.0" fill="var(--ink-soft, #586470)" font-size="12" text-anchor="middle">incidents, deployments, costs</text>
+  <path d="M276 172 L704 172" stroke="var(--border, #ccd6de)" stroke-width="1"/>
+  <text x="276.0" y="194.0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="1"><tspan fill="var(--accent, #2f5c8f)" font-weight="700">4</tspan><tspan dx="8" fill="var(--ink-soft, #586470)">·&#160;EVERY AGENT IS MANAGED</tspan></text>
+  <rect x="276.0" y="206" width="70.0" height="24" rx="3" fill="none" stroke="var(--accent, #2f5c8f)" stroke-width="1.2"/>
+  <text x="311.0" y="222.5" fill="var(--accent, #2f5c8f)" font-size="12" text-anchor="middle">identity</text>
+  <rect x="354.6" y="206" width="91.0" height="24" rx="3" fill="none" stroke="var(--accent, #2f5c8f)" stroke-width="1.2"/>
+  <text x="400.1" y="222.5" fill="var(--accent, #2f5c8f)" font-size="12" text-anchor="middle">permissions</text>
+  <rect x="454.2" y="206" width="56.0" height="24" rx="3" fill="none" stroke="var(--accent, #2f5c8f)" stroke-width="1.2"/>
+  <text x="482.2" y="222.5" fill="var(--accent, #2f5c8f)" font-size="12" text-anchor="middle">skills</text>
+  <rect x="518.8" y="206" width="49.0" height="24" rx="3" fill="none" stroke="var(--accent, #2f5c8f)" stroke-width="1.2"/>
+  <text x="543.3" y="222.5" fill="var(--accent, #2f5c8f)" font-size="12" text-anchor="middle">tools</text>
+  <rect x="576.4" y="206" width="49.0" height="24" rx="3" fill="none" stroke="var(--accent, #2f5c8f)" stroke-width="1.2"/>
+  <text x="600.9" y="222.5" fill="var(--accent, #2f5c8f)" font-size="12" text-anchor="middle">owner</text>
+  <rect x="634.0" y="206" width="70.0" height="24" rx="3" fill="none" stroke="var(--accent, #2f5c8f)" stroke-width="1.2"/>
+  <text x="669.0" y="222.5" fill="var(--accent, #2f5c8f)" font-size="12" text-anchor="middle">activity</text>
+  <path d="M600.0 246 L600.0 288" fill="none" stroke="var(--ink-soft, #586470)" stroke-width="1.5" marker-end="url(#m27-arrow)"/>
+  <text x="612.0" y="272.0" fill="var(--ink-soft, #586470)" font-size="12" text-anchor="start">their work</text>
+  <rect x="480.0" y="290.0" width="240.0" height="62.0" rx="4" fill="none" stroke="currentColor" stroke-width="2"/>
+  <text x="600.0" y="316.0" fill="currentColor" font-size="14" text-anchor="middle" font-weight="600">independent checks</text>
+  <text x="600.0" y="336.0" fill="var(--ink-soft, #586470)" font-size="12" text-anchor="middle">not by the agent that did the work</text>
+  <path d="M480 321.0 L162 321.0" fill="none" stroke="var(--ink-soft, #586470)" stroke-width="1.5" marker-end="url(#m27-arrow)"/>
+  <text x="182.0" y="307.0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="1"><tspan fill="var(--accent, #2f5c8f)" font-weight="700">3</tspan><tspan dx="8" fill="var(--ink-soft, #586470)">·&#160;CHECKED, THEN APPROVED</tspan></text>
+  <text x="320.0" y="342.0" fill="var(--ink-soft, #586470)" font-size="12" text-anchor="middle">you approve by risk and outcome,</text>
+  <text x="320.0" y="358.0" fill="var(--ink-soft, #586470)" font-size="12" text-anchor="middle">not line by line</text>
+  </g>
+</svg>

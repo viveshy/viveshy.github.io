@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" role="img" aria-labelledby="t">
+  <title id="t">Two separate panels: 2026, coding agents, on a shorter white panel, and 2027, engineering operators, on a taller filled panel</title>
+  <!--
+    Treated as a cover: paper ground with a faint dot grid, serif type,
+    hairline rules. The two years stand apart with a clear gap, and the
+    years are the headline. 2027 is the filled, taller panel because it is
+    the point. Bottom-aligned columns read as a step up at the 104x68
+    list thumbnail, a structure none of the other covers use.
+  -->
+  <defs>
+    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="1.4" cy="1.4" r="1.4" fill="#1d2b3a" opacity="0.07"/>
+    </pattern>
+  </defs>
+  <rect width="720" height="360" fill="#eef2f6"/>
+  <rect width="720" height="360" fill="url(#dots)"/>
+  <g>
+    <rect x="118.0" y="112" width="230.0" height="188" rx="2" fill="#ffffff" stroke="#cfd9e4" stroke-width="1.5"/>
+    <text x="142.0" y="214" font-family="Georgia, 'Times New Roman', 'Iowan Old Style', serif" font-size="58" fill="#5c6b7a">2026</text>
+    <rect x="142.0" y="234" width="182.0" height="1" fill="#cfd9e4" opacity="1"/>
+    <text x="142.0" y="266" font-family="Georgia, 'Times New Roman', 'Iowan Old Style', serif" font-size="18" fill="#5c6b7a" font-style="italic">coding agents</text>
+    <rect x="382.0" y="64" width="230.0" height="236" rx="2" fill="#2f5c8f"/>
+    <text x="406.0" y="214" font-family="Georgia, 'Times New Roman', 'Iowan Old Style', serif" font-size="58" fill="#ffffff">2027</text>
+    <rect x="406.0" y="234" width="182.0" height="1" fill="#ffffff" opacity="0.35"/>
+    <text x="406.0" y="266" font-family="Georgia, 'Times New Roman', 'Iowan Old Style', serif" font-size="18" fill="#ffffff" font-style="italic">engineering operators</text>
+    <path d="M361.0 186 L369.0 194 L361.0 202" fill="none" stroke="#93a1af" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
