@@ -25,6 +25,11 @@ const writing = defineCollection({
 			...base,
 			description: z.string(),
 			heroImage: image().optional(),
+			// The link preview card (og:image). A PNG, because social
+			// platforms reject SVG. Made from the banner by
+			// scripts/gen-og-posts.mjs; without it the page falls back to
+			// public/og-default.png.
+			ogImage: image().optional(),
 			// Set for pieces republished from elsewhere (e.g. a LinkedIn
 			// article) so search engines credit the original instead of
 			// splitting rank between two copies.

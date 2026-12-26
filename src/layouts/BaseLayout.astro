@@ -11,6 +11,8 @@ interface Props {
 	type?: 'website' | 'article';
 	pubDate?: Date;
 	canonicalUrl?: string;
+	/** Site-relative path to a PNG preview card; defaults in BaseHead. */
+	ogImage?: string;
 }
 
 const {
@@ -20,6 +22,7 @@ const {
 	type,
 	pubDate,
 	canonicalUrl,
+	ogImage,
 } = Astro.props;
 ---
 
@@ -32,6 +35,7 @@ const {
 			type={type}
 			pubDate={pubDate}
 			canonicalUrl={canonicalUrl}
+			ogImage={ogImage}
 		/>
 	</head>
 	<body>

@@ -109,6 +109,30 @@ for strokes — the literal fallback keeps the file correct if opened on
 its own. The `.diagram` class handles sizing and breaks the figure out
 past the reading measure so it stays legible.
 
+## Link previews
+
+LinkedIn, X and Slack build a share card from `og:image`, and none of them
+accept SVG. A Writing entry with a banner gets its own card by rendering
+the banner to a 1200×630 PNG beside it:
+
+```bash
+node scripts/gen-og-posts.mjs
+```
+
+```yaml
+heroImage: ./images/banner.svg
+ogImage: ./images/og.png
+```
+
+Rerun the script after changing a banner and commit the PNG. It runs
+locally, not in CI: the banners set their type in Georgia, which this
+machine maps to the metric-compatible Gelasio, and a runner without it
+would set the labels in a wider serif. Pages without `ogImage` use
+`public/og-default.png`, made by `scripts/gen-og.mjs`.
+
+LinkedIn caches a card for about a week. After changing one, paste the
+URL into its Post Inspector to fetch it again.
+
 ## Importing from LinkedIn
 
 ```bash
