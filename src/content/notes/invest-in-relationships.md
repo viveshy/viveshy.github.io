@@ -1,5 +1,5 @@
 ---
-title: Build Genuine Relationships
+title: Build Genuine Professional Relationships
 description: You need people who encourage you, support you, and stand by you.
 pubDate: 2026-09-26
 draft: false
